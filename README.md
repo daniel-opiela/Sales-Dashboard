@@ -1,34 +1,72 @@
-# 📈 E-Commerce Sales Dashboard
 
-Interaktywny dashboard analityczny stworzony w **Tableau Public**, przeznaczony do monitorowania wyników sprzedażowych, przychodów, liczby zamówień oraz średniej wartości zamówienia (AOV) w ujęciu dziennym i geograficznym.
+# E-Commerce Sales & Revenue Performance Dashboard
 
----
+## Project Overview
 
-### 🔗 Interaktywny Dashboard
-Kliknij poniższy obrazek, aby otworzyć i przeanalizować pełną, interaktywną wersję w **Tableau Public**:
+An interactive Tableau dashboard designed to analyze
+e-commerce sales performance, revenue, customer orders
+and product categories.
 
-[![Podgląd Dashboardu](dashboard-preview.png)](https://public.tableau.com/app/profile/daniel.opiela/viz/Dashboardsprzedaowy/Dashboard1#3)
+This educational project was developed as part of
+the Mate Academy Data Analytics program.
 
-> **Link bezpośredni:** [Sales Dashboard on Tableau Public](https://public.tableau.com/app/profile/daniel.opiela/viz/Dashboardsprzedaowy/Dashboard1#3)
+## Business Objectives
 
----
+- Monitor sales performance and key business metrics.
+- Analyze daily revenue and order trends.
+- Identify top-performing products and categories.
+- Compare sales performance across countries.
+- Explore sales performance by device type.
 
-### 📊 Kluczowe Wskaźniki Efektywności (KPI)
+## Dashboard Preview
 
-* **Revenue (Przychód):** `$31,971,731` – łączny przychód ze sprzedaży w analizowanym okresie.
-* **Orders (Liczba zamówień):** `33,538` – całkowita liczba zrealizowanych zamówień.
-* **Average Order Value (Średnia wartość zamówienia):** `$953` – średnia kwota przypadająca na jedno zamówienie.
+![Sales Dashboard](sales-dashboard.png)
 
----
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/daniel.opiela/viz/Dashboardsprzedaowy/Dashboard1#3)
 
-### 🔍 Zakres i Funkcjonalności
+## Key Performance Indicators (KPIs)
 
-* **Trendy dzienne (Daily Trends):** Wykresy liniowe pokazujące dzienną zmienność przychodów oraz liczby zamówień (zakres od `11/01/2020` do `01/27/2021`).
-* **Analiza geograficzna (Country):** Mapa rozkładu sprzedaży w rozbiciu na rynki/kraje.
-* **Filtrowanie interaktywne:** Możliwość filtrowania danych według kategorii produktów (`category`), krajów (`country`), zakresów dat oraz rang przychodowych (`Rank revenue`).
+| Metric | Value |
+|---|---:|
+| Total Revenue | $31,971,731 |
+| Total Orders | 33,538 |
+| Average Order Value (AOV) | $953 |
 
----
+## Key Business Insights
 
-### 🛠️ Użyte Narzędzia
-* **Tableau Public** – wizualizacja danych i budowa interaktywnego panelu e-commerce
-* **Git & GitHub** – dokumentacja oraz prezentacja projektu w portfolio
+- Total revenue reached approximately $31.97 million.
+- The average order value was $953.
+- Sofas and armchairs were the leading product category.
+- Sofas, chairs and beds generated approximately 61%
+  of total revenue.
+- Revenue and order volumes fluctuated throughout
+  the analyzed period.
+
+## Dashboard Features
+
+- Daily revenue and order trend analysis
+- Geographic sales analysis
+- Product and category performance analysis
+- Device-based analysis
+- Interactive category, country and date filters
+
+## Tools and Technologies
+
+- Tableau Public
+- Data Visualization
+- Business Intelligence
+- KPI Reporting
+- GitHub
+
+## Skills Demonstrated
+
+- Exploratory data analysis
+- Dashboard development
+- Business metric interpretation
+- Interactive data visualization
+- Analytical thinking
+- Project documentation
+
+## Project Status
+
+Completed educational project - Mate Academy.
